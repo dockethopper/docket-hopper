@@ -1,4 +1,4 @@
-numpy>=1.26
-pytest>=8
-pyyaml>=6
-anthropic>=2.4
+numpy>=2.5.5
+pytest>=9.2.0
+pyyaml>=6.0.4
+anthropic>=2.14.0
